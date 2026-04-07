@@ -1,0 +1,7 @@
+{
+  "name": "Z-CORE | Profil Employabilité - Mohammed Ilyes",
+  "description": "Interface haute fidélité de profil d'employabilité et d'expertise technique pour Mohammed Ilyes, optimisée pour l'écosystème Z-CORE.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
